@@ -26,6 +26,7 @@ from launch_param_builder import load_xacro
 from launch_pal.arg_utils import read_launch_argument
 from launch_pal.arg_utils import LaunchArgumentsBase
 from launch_pal.robot_arguments import CommonArgs
+from launch_ros.parameter_descriptions import ParameterValue
 from dataclasses import dataclass
 from tiago_dual_description.launch_arguments import TiagoDualArgs
 from launch_pal import calibration_utils
@@ -75,7 +76,8 @@ def declare_actions(launch_description: LaunchDescription, launch_args: LaunchAr
                executable='robot_state_publisher',
                output='both',
                parameters=[{'use_sim_time': LaunchConfiguration('use_sim_time'),
-                            'robot_description': LaunchConfiguration('robot_description')}])
+                            'robot_description': ParameterValue(
+                                LaunchConfiguration('robot_description'), value_type=str)}])
 
     launch_description.add_action(rsp)
 
