@@ -2,6 +2,12 @@
 Changelog for package tiago_dual_description
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* convert robot_description into string to be parsed by yaml
+* Bump cmake_minimum_required to 3.10
+* Contributors: Mathias Lüdtke, francescodorazio
+
 3.1.2 (2026-04-23)
 ------------------
 * add calibration_tool parameter
