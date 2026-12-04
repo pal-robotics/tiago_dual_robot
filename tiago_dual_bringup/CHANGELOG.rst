@@ -2,8 +2,8 @@
 Changelog for package tiago_dual_bringup
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+3.1.3 (2026-12-04)
+------------------
 * Bump cmake_minimum_required to 3.10
 * Contributors: Mathias Lüdtke
 
